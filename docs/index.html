@@ -98,6 +98,7 @@
   .map-node:hover { background: #2A2826; border-color: rgba(255,255,255,0.50); color: #FFF; transform: translate(-50%, -50%) scale(1.04); }
   .map-node.active { background: #DA623E; border-color: #DA623E; color: #FFF; }
 
+
   .ev-dot-hit { position: absolute; top: 50%; transform: translate(-50%, -50%); z-index: 3; width: 20px; height: 26px; display: flex; align-items: center; justify-content: center; cursor: pointer; background: transparent; border: 0; padding: 0; transition: opacity 0.18s; }
   .ev-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(245, 242, 236, 0.62); border: 1px solid rgba(16, 15, 14, 0.8); transition: transform 0.14s, background 0.14s, box-shadow 0.14s; }
   .ev-dot-hit.pre .ev-dot { background: rgba(245, 242, 236, 0.42); }
@@ -502,9 +503,10 @@ async function init() {
 
   async function preloadPlaceData(placeId) {
     const { pq, storyUrl, assetUrl } = getPlaceUrls(placeId);
-    const [story, meta] = await Promise.all([
+    const [story, meta, landmarks] = await Promise.all([
       fetch(storyUrl).then(r => r.json()),
       fetch(assetUrl('meta.json')).then(r => r.json()),
+      placeId === 'waltham-ma' ? fetch(assetUrl('photos/catalog.json')).then(r => r.json()) : Promise.resolve([]),
     ]);
     const loadDemTile = async url => {
       const blob = await fetch(url).then(r => r.blob());
@@ -522,7 +524,7 @@ async function init() {
       Promise.all(mapEntries.map(async m => ({ m, img: await loadImage(assetUrl(m.file)) }))),
       createPaperAudio(story.lat ?? meta.lat ?? 42.4604, story.lon ?? meta.lon ?? -71.3489),
     ]);
-    return { placeId, pq, story, meta, mapEntries, tileImgs, mapImgs, paperAudio };
+    return { placeId, pq, story, meta, landmarks, mapEntries, tileImgs, mapImgs, paperAudio };
   }
 
   let hasVisitedHome = false, lastVisitedPlaceId = '';
@@ -594,7 +596,7 @@ async function init() {
   }
 
   async function mountPlace(preloaded, handoffCam = null) {
-  let { placeId, pq, story, meta, mapEntries, tileImgs, mapImgs, paperAudio } = preloaded;
+  let { placeId, pq, story, meta, landmarks = [], mapEntries, tileImgs, mapImgs, paperAudio } = preloaded;
   const ac = new AbortController();
   const { signal } = ac;
 
@@ -863,6 +865,8 @@ async function init() {
     holoStem.material.opacity = 0.88 * a;
     pinCore.material.opacity = a;
   };
+  let holoPhoto = null, holoPhotoPlace = null;
+  let photoRequest = 0;
 
   function wrapBalancedLines(str, maxSingle = 28) {
     const clean = String(str || '').trim();
@@ -883,12 +887,14 @@ async function init() {
     const key = `${text}|${Math.round(prog * 40)}`;
     if (key !== lastHoloKey) {
       lastHoloKey = key;
+      const hasPhoto = Boolean(holoPhoto?.complete && holoPhoto.naturalWidth && holoPhotoPlace && placeId === 'waltham-ma');
       const fSz = 36, padX = 28, padY = 18, lineH = Math.round(fSz * 1.28);
       const lines = wrapBalancedLines(text, 28);
       holoCtx.font = `500 ${fSz}px GS, sans-serif`;
       const maxW = Math.max(...lines.map(l => holoCtx.measureText(l).width));
-      const cw = Math.min(1200, Math.ceil(maxW + padX * 2));
-      const ch = Math.ceil(padY * 2 + lines.length * lineH);
+      const photoW = hasPhoto ? 300 : 0, gap = hasPhoto ? 22 : 0;
+      const cw = Math.min(1400, Math.ceil(maxW + padX * 2 + photoW + gap));
+      const ch = Math.ceil(Math.max(padY * 2 + lines.length * lineH, hasPhoto ? 210 : 0));
       if (holoCanvas.width !== cw || holoCanvas.height !== ch) {
         holoCanvas.width = cw; holoCanvas.height = ch;
         holoTex.dispose(); holoTex = new THREE.CanvasTexture(holoCanvas); holoTex.colorSpace = THREE.SRGBColorSpace; holoTex.anisotropy = 16;
@@ -898,15 +904,25 @@ async function init() {
       const g = holoCtx.createLinearGradient(0, 0, 0, ch);
       g.addColorStop(0.0, 'rgba(14, 14, 16, 0.54)'); g.addColorStop(1.0, 'rgba(16, 15, 14, 0.58)');
       holoCtx.fillStyle = g; holoCtx.fillRect(0, 0, cw, ch);
+      if (hasPhoto) {
+        const ph = ch - padY * 2, pw = Math.min(photoW, ph * 1.48);
+        const scale = Math.min(pw / holoPhoto.naturalWidth, ph / holoPhoto.naturalHeight);
+        const iw = holoPhoto.naturalWidth * scale, ih = holoPhoto.naturalHeight * scale;
+        holoCtx.drawImage(holoPhoto, padX + (pw - iw) / 2, padY + (ph - ih) / 2, iw, ih);
+        holoCtx.strokeStyle = 'rgba(255,255,255,.22)'; holoCtx.lineWidth = 2; holoCtx.strokeRect(padX, padY, pw, ph);
+      }
       const totalChars = lines.reduce((a, l) => a + l.length, 0);
       let rem = Math.max(0, Math.round(totalChars * prog));
-      holoCtx.font = `500 ${fSz}px GS, sans-serif`; holoCtx.textAlign = 'left'; holoCtx.textBaseline = 'middle';
+      holoCtx.font = `500 ${fSz}px GS, sans-serif`; holoCtx.textAlign = 'center'; holoCtx.textBaseline = 'middle';
       holoCtx.fillStyle = '#FFFFFF';
+      const textLeft = padX + (hasPhoto ? photoW + gap : 0), textRight = cw - padX;
+      const textCenter = (textLeft + textRight) * 0.5;
+      const textTop = (ch - lines.length * lineH) * 0.5;
       lines.forEach((ln, li) => {
         if (rem <= 0) return;
         const sub = ln.slice(0, rem);
         rem -= ln.length;
-        holoCtx.fillText(sub, padX, padY + lineH * (li + 0.5));
+        holoCtx.fillText(sub, textCenter, textTop + lineH * (li + 0.5));
       });
       holoTex.needsUpdate = true;
       const pxToW = 0.00150;
@@ -1210,6 +1226,7 @@ async function init() {
     if (filmPlaying) {
       if (!activePlan) rebuildPlan();
       activePlace = null;
+      hideHistoryPhoto();
       if (curT >= (activePlan.duration || 75) - 0.15) curT = 0;
       filmActive = true;
       syncFilmTime(curT, false);
@@ -1241,8 +1258,24 @@ async function init() {
     }
   }
 
+  const hideHistoryPhoto = () => { photoRequest++; holoPhotoPlace = null; holoPhoto = null; lastHoloKey = ''; };
+  const showHistoryPhoto = pl => {
+    hideHistoryPhoto();
+    const record = landmarks.find(p => p.year === parseYearNum(pl.year) && (!p.caption || p.caption === pl.caption));
+    if (!record) return;
+    const request = photoRequest;
+    const img = new Image();
+    img.onload = () => {
+      if (request !== photoRequest || signal.aborted) return;
+      holoPhoto = img; holoPhotoPlace = pl; lastHoloKey = '';
+      renderHoloPanel(`${pl.year ? pl.year + ' ' : ''}${pl.caption}`, pl.xKm, pl.zKm, cam.azim, 1);
+    };
+    img.src = getPlaceUrls(placeId).assetUrl(`photos/${record.file}`);
+  };
+
   function clearPlacePin() {
     exitFilmToExplore();
+    hideHistoryPhoto();
     activePlace = null; targetDim = 0; holoGroup.visible = false; setHoloOpacity(1.0);
     document.querySelectorAll('.ev-dot-hit').forEach(x => x.classList.remove('active'));
     syncMapNodeHighlight(null);
@@ -1262,6 +1295,7 @@ async function init() {
       return;
     }
     clearPlacePin();
+    hideHistoryPhoto();
     setEraExplorer(label, true);
     const idx = timelineStops.findIndex(s => s.kind === 'map' && s.label === curEra);
     if (idx >= 0) activeStopIdx = idx;
@@ -1282,6 +1316,7 @@ async function init() {
     exitFilmToExplore();
     if (beforePlaceFocusHook) beforePlaceFocusHook();
     activePlace = pl; targetDim = 1.0; setHoloOpacity(1.0);
+    showHistoryPhoto(pl);
     const stopIdx = timelineStops.findIndex(s => s.kind === 'event' && s.place === pl);
     if (stopIdx >= 0) activeStopIdx = stopIdx;
     document.querySelectorAll('.ev-dot-hit').forEach(d => d.classList.toggle('active', d._place === pl));
