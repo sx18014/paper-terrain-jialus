@@ -513,7 +513,7 @@ async function init() {
     const mapEntries = (story.historicalMaps || []).filter(m => m.file && m.file !== '__plaster__').map(m => {
       const match = m.file.match(/(\d{4})/);
       const yearNum = m.file.includes('modern') ? 2026 : (match ? parseInt(match[1], 10) : 2026);
-      const label = String(yearNum);
+      const label = m.label || String(yearNum);
       return { label, yearNum, file: m.file, t: m.t, fadeDur: m.fadeDur ?? 1.2 };
     }).sort((a, b) => a.yearNum - b.yearNum);
 
@@ -1017,7 +1017,7 @@ async function init() {
         for (const m of (activePlan.maps || [])) {
           if (!(m.t > 0)) continue;
           const match = m.file?.match(/(\d{4})/);
-          const lbl = m.file?.includes('modern') ? '2026' : (match ? match[1] : '');
+          const lbl = m.label || (m.file?.includes('modern') ? '2026' : (match ? match[1] : ''));
           const mEl = mapEls.find(el => el.dataset.era === lbl);
           if (mEl && typeof mEl._pct === 'number') {
             pts.push({ t: m.t, pct: mEl._pct });
@@ -1142,7 +1142,7 @@ async function init() {
       xfadeUniforms.uModB.value = (curM.isModern || String(curM.file || '').includes('modern')) ? 1.0 : 0.0;
       xfadeUniforms.uMix.value = (ci === 0 || !(curM.fadeDur > 0)) ? 1.0 : easeInOut(clamp01((curT - curM.t) / curM.fadeDur));
       const match = curM.file?.match(/(\d{4})/);
-      const activeEraLbl = curM.file?.includes('modern') ? '2026' : (match ? match[1] : curEra);
+      const activeEraLbl = curM.label || (curM.file?.includes('modern') ? '2026' : (match ? match[1] : curEra));
       curEra = activeEraLbl; eraMix = 1.0;
     }
 
@@ -1255,7 +1255,7 @@ async function init() {
       setFilmPlaying(false);
       const m = (activePlan?.maps || []).find(hm => {
         const match = hm.file?.match(/(\d{4})/);
-        const lbl = hm.file?.includes('modern') ? '2026' : (match ? match[1] : '');
+        const lbl = hm.label || (hm.file?.includes('modern') ? '2026' : (match ? match[1] : ''));
         return lbl === label;
       });
       if (m) syncFilmTime(Math.min(activePlan.duration || 75, (m.t || 0) + (m.fadeDur || 0) * 0.8), true);

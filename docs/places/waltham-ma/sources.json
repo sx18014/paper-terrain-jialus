@@ -1,0 +1,54 @@
+{
+  "credit": "U.S. Geological Survey",
+  "retrieved": "2026-12-05",
+  "elevation": {
+    "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+    "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=image&bbox=-7937627.349965331%2C5209535.777230251%2C-7922060.503352354%2C5225102.6238432275&bboxSR=3857&imageSR=3857&size=768%2C768&format=tiff&interpolation=RSP_BilinearInterpolation&pixelType=F32&noData=-9999&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+    "minMeters": 0.009999999776482582,
+    "maxMeters": 145.49200439453125,
+    "note": "3DEP service DEM, resampled to about 15 m; not raw lidar point clouds."
+  },
+  "maps": [
+    {
+      "file": "layers/historical/usgs_1893-1894.webp",
+      "mapYear": "1893-1894",
+      "serviceSnapshotYear": null,
+      "rasterIds": [
+        6234,
+        6347
+      ],
+      "request": "https://historical1.arcgis.com/arcgis/rest/services/USGS_Historical_Topographic_Maps/ImageServer/exportImage?f=image&bbox=-7936612.120838398%2C5210551.006357184%2C-7923075.732479287%2C5224087.3947162945&bboxSR=3857&imageSR=3857&size=2048%2C2048&format=png32&interpolation=RSP_BilinearInterpolation&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B6234%2C+6347%5D%2C+%22mosaicOperation%22%3A+%22MT_FIRST%22%7D"
+    },
+    {
+      "file": "layers/historical/usgs_1943-1946.webp",
+      "mapYear": "1943-1946",
+      "serviceSnapshotYear": null,
+      "rasterIds": [
+        5784,
+        5882,
+        5653,
+        5862
+      ],
+      "request": "https://historical1.arcgis.com/arcgis/rest/services/USGS_Historical_Topographic_Maps/ImageServer/exportImage?f=image&bbox=-7936612.120838398%2C5210551.006357184%2C-7923075.732479287%2C5224087.3947162945&bboxSR=3857&imageSR=3857&size=2048%2C2048&format=png32&interpolation=RSP_BilinearInterpolation&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B5784%2C+5882%2C+5653%2C+5862%5D%2C+%22mosaicOperation%22%3A+%22MT_FIRST%22%7D"
+    },
+    {
+      "file": "layers/historical/usgs_1956-1958.webp",
+      "mapYear": "1956-1958",
+      "serviceSnapshotYear": null,
+      "rasterIds": [
+        4505,
+        4630,
+        4366,
+        4606
+      ],
+      "request": "https://historical1.arcgis.com/arcgis/rest/services/USGS_Historical_Topographic_Maps/ImageServer/exportImage?f=image&bbox=-7936612.120838398%2C5210551.006357184%2C-7923075.732479287%2C5224087.3947162945&bboxSR=3857&imageSR=3857&size=2048%2C2048&format=png32&interpolation=RSP_BilinearInterpolation&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B4505%2C+4630%2C+4366%2C+4606%5D%2C+%22mosaicOperation%22%3A+%22MT_FIRST%22%7D"
+    },
+    {
+      "file": "layers/historical/usgs_modern_topo.webp",
+      "mapYear": null,
+      "serviceSnapshotYear": 2026,
+      "rasterIds": null,
+      "request": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/export?f=image&bbox=-7936612.120838398%2C5210551.006357184%2C-7923075.732479287%2C5224087.3947162945&bboxSR=3857&imageSR=3857&size=2048%2C2048&format=png&interpolation=RSP_BilinearInterpolation&transparent=false"
+    }
+  ]
+}

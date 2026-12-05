@@ -1,0 +1,618 @@
+{
+  "title": "Waltham, MA",
+  "lat": 42.375,
+  "lon": -71.235,
+  "halfKm": 5,
+  "duration": 74.52,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 65.92,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    1893,
+    1943,
+    1956,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/usgs_1893-1894.webp",
+      "label": "1893–1894",
+      "fadeDur": 0
+    },
+    {
+      "t": 20.77,
+      "file": "layers/historical/usgs_1943-1946.webp",
+      "label": "1943–1946",
+      "fadeDur": 1.39
+    },
+    {
+      "t": 47.28,
+      "file": "layers/historical/usgs_1956-1958.webp",
+      "label": "1956–1958",
+      "fadeDur": 1.39
+    },
+    {
+      "t": 65.92,
+      "file": "layers/historical/usgs_modern_topo.webp",
+      "label": "2026",
+      "fadeDur": 1.55
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      1893
+    ],
+    [
+      36.98,
+      1943
+    ],
+    [
+      47.23,
+      1956
+    ],
+    [
+      63.06,
+      2026
+    ],
+    [
+      74.52,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1854:",
+      "caption": "Watchmakers begin production at the Waltham factory.",
+      "xKm": -0.754,
+      "zKm": 0.897,
+      "panelYawDeg": 29,
+      "isAreaWide": false,
+      "tStart": 8.08,
+      "tEnd": 11.9,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1886:",
+      "caption": "The Paines complete Stonehurst.",
+      "xKm": 0.292,
+      "zKm": -1.441,
+      "panelYawDeg": 71,
+      "isAreaWide": false,
+      "tStart": 15.16,
+      "tEnd": 18.98,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1893:",
+      "caption": "Waltham acquires Prospect Hill parkland.",
+      "xKm": -1.595,
+      "zKm": -1.303,
+      "panelYawDeg": 175,
+      "isAreaWide": false,
+      "tStart": 25.58,
+      "tEnd": 29.4,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1935:",
+      "caption": "Preservationists organize to save Gore Place.",
+      "xKm": 1.942,
+      "zKm": 0.309,
+      "panelYawDeg": 281,
+      "isAreaWide": false,
+      "tStart": 34.6,
+      "tEnd": 38.42,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1948:",
+      "caption": "Brandeis welcomes students to Waltham.",
+      "xKm": -2.035,
+      "zKm": 1.039,
+      "panelYawDeg": 343,
+      "isAreaWide": false,
+      "tStart": 41.68,
+      "tEnd": 45.5,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1968:",
+      "caption": "Bentley opens its Waltham campus.",
+      "xKm": 1.184,
+      "zKm": -1.403,
+      "panelYawDeg": 395,
+      "isAreaWide": false,
+      "tStart": 52.1,
+      "tEnd": 55.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1988:",
+      "caption": "The Charles River Museum opens.",
+      "xKm": 0.068,
+      "zKm": 0.242,
+      "panelYawDeg": 285,
+      "isAreaWide": false,
+      "tStart": 61.12,
+      "tEnd": 64.94,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1854:",
+      "caption": "Watchmakers begin production at the Waltham factory.",
+      "xKm": -0.754,
+      "zKm": 0.897,
+      "era": "1893–1894"
+    },
+    {
+      "year": "1857:",
+      "caption": "Waltham establishes Mount Feake Cemetery.",
+      "xKm": -1.188,
+      "zKm": 1.175,
+      "era": "1893–1894"
+    },
+    {
+      "year": "1886:",
+      "caption": "The Paines complete Stonehurst.",
+      "xKm": 0.292,
+      "zKm": -1.441,
+      "era": "1893–1894"
+    },
+    {
+      "year": "1893:",
+      "caption": "Waltham acquires Prospect Hill parkland.",
+      "xKm": -1.595,
+      "zKm": -1.303,
+      "era": "1893–1894"
+    },
+    {
+      "year": "1893:",
+      "caption": "The state establishes Beaver Brook Reservation.",
+      "xKm": 3.103,
+      "zKm": -2.05,
+      "era": "1893–1894"
+    },
+    {
+      "year": "1935:",
+      "caption": "Preservationists organize to save Gore Place.",
+      "xKm": 1.942,
+      "zKm": 0.309,
+      "era": "1893–1894"
+    },
+    {
+      "year": "1948:",
+      "caption": "Brandeis welcomes students to Waltham.",
+      "xKm": -2.035,
+      "zKm": 1.039,
+      "era": "1943–1946"
+    },
+    {
+      "year": "1952:",
+      "caption": "The Lymans donate their estate for preservation.",
+      "xKm": 0.511,
+      "zKm": -0.944,
+      "era": "1943–1946"
+    },
+    {
+      "year": "1968:",
+      "caption": "Bentley opens its Waltham campus.",
+      "xKm": 1.184,
+      "zKm": -1.403,
+      "era": "1956–1958"
+    },
+    {
+      "year": "1988:",
+      "caption": "The Charles River Museum opens.",
+      "xKm": 0.068,
+      "zKm": 0.242,
+      "era": "1956–1958"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 34,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 2.4,
+      "elevDeg": 85,
+      "azimDeg": 0,
+      "dist": 30.2,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.4,
+      "hold": false
+    },
+    {
+      "t": 4.27,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 15.6,
+      "lxKm": 0,
+      "ly": 0.06,
+      "lzKm": -0.3,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 5.93,
+      "elevDeg": 48,
+      "azimDeg": 14,
+      "dist": 13.8,
+      "lxKm": 0.8,
+      "ly": 0.07,
+      "lzKm": -0.9,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 8,
+      "elevDeg": 26,
+      "azimDeg": 22,
+      "dist": 4.9,
+      "lxKm": -0.754,
+      "ly": 0.371,
+      "lzKm": 0.897,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 11.55,
+      "elevDeg": 25.5,
+      "azimDeg": 36,
+      "dist": 4.8,
+      "lxKm": -0.754,
+      "ly": 0.371,
+      "lzKm": 0.897,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 13.22,
+      "elevDeg": 24,
+      "azimDeg": 59.1,
+      "dist": 6.4,
+      "lxKm": -0.816,
+      "ly": 0.18,
+      "lzKm": -0.722,
+      "fov": 31.4,
+      "hold": false
+    },
+    {
+      "t": 15.08,
+      "elevDeg": 26,
+      "azimDeg": 78,
+      "dist": 4.9,
+      "lxKm": 0.292,
+      "ly": 0.61,
+      "lzKm": -1.441,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 18.63,
+      "elevDeg": 25.5,
+      "azimDeg": 64,
+      "dist": 4.8,
+      "lxKm": 0.292,
+      "ly": 0.61,
+      "lzKm": -1.441,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 20.23,
+      "elevDeg": 86,
+      "azimDeg": 107.7,
+      "dist": 17.6,
+      "lxKm": 0.84,
+      "ly": 0,
+      "lzKm": -0.35,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 22.36,
+      "elevDeg": 86,
+      "azimDeg": 143,
+      "dist": 17.6,
+      "lxKm": 0.35,
+      "ly": 0,
+      "lzKm": 0.84,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 23.96,
+      "elevDeg": 48,
+      "azimDeg": 159.7,
+      "dist": 10.2,
+      "lxKm": -0.623,
+      "ly": 0.12,
+      "lzKm": -0.231,
+      "fov": 31.8,
+      "hold": false
+    },
+    {
+      "t": 25.5,
+      "elevDeg": 26,
+      "azimDeg": 168,
+      "dist": 4.9,
+      "lxKm": -1.595,
+      "ly": 0.958,
+      "lzKm": -1.303,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 29.05,
+      "elevDeg": 25.5,
+      "azimDeg": 182,
+      "dist": 4.8,
+      "lxKm": -1.595,
+      "ly": 0.958,
+      "lzKm": -1.303,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 30.58,
+      "elevDeg": 54,
+      "azimDeg": 219.1,
+      "dist": 14.8,
+      "lxKm": 0.9,
+      "ly": 0.06,
+      "lzKm": 1.1,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 32.65,
+      "elevDeg": 50,
+      "azimDeg": 260.4,
+      "dist": 14.2,
+      "lxKm": -1.1,
+      "ly": 0.06,
+      "lzKm": 0.8,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 34.52,
+      "elevDeg": 26,
+      "azimDeg": 288,
+      "dist": 4.9,
+      "lxKm": 1.942,
+      "ly": 0.381,
+      "lzKm": 0.309,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 38.07,
+      "elevDeg": 25.5,
+      "azimDeg": 274,
+      "dist": 4.8,
+      "lxKm": 1.942,
+      "ly": 0.381,
+      "lzKm": 0.309,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 39.74,
+      "elevDeg": 24,
+      "azimDeg": 308.1,
+      "dist": 6.4,
+      "lxKm": -0.587,
+      "ly": 0.18,
+      "lzKm": 0.989,
+      "fov": 31.4,
+      "hold": false
+    },
+    {
+      "t": 41.6,
+      "elevDeg": 26,
+      "azimDeg": 336,
+      "dist": 4.9,
+      "lxKm": -2.035,
+      "ly": 0.592,
+      "lzKm": 1.039,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 45.15,
+      "elevDeg": 25.5,
+      "azimDeg": 350,
+      "dist": 4.8,
+      "lxKm": -2.035,
+      "ly": 0.592,
+      "lzKm": 1.039,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 46.75,
+      "elevDeg": 86,
+      "azimDeg": 371.8,
+      "dist": 17.6,
+      "lxKm": -0.56,
+      "ly": 0,
+      "lzKm": -0.77,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 48.88,
+      "elevDeg": 86,
+      "azimDeg": 389.5,
+      "dist": 17.6,
+      "lxKm": 0.77,
+      "ly": 0,
+      "lzKm": 0.35,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 50.48,
+      "elevDeg": 48,
+      "azimDeg": 397.8,
+      "dist": 10.2,
+      "lxKm": 0.977,
+      "ly": 0.12,
+      "lzKm": -0.526,
+      "fov": 31.8,
+      "hold": false
+    },
+    {
+      "t": 52.02,
+      "elevDeg": 26,
+      "azimDeg": 402,
+      "dist": 4.9,
+      "lxKm": 1.184,
+      "ly": 0.647,
+      "lzKm": -1.403,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 55.57,
+      "elevDeg": 25.5,
+      "azimDeg": 388,
+      "dist": 4.8,
+      "lxKm": 1.184,
+      "ly": 0.647,
+      "lzKm": -1.403,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 57.1,
+      "elevDeg": 54,
+      "azimDeg": 349.5,
+      "dist": 14.8,
+      "lxKm": 1.1,
+      "ly": 0.06,
+      "lzKm": 0.6,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 59.17,
+      "elevDeg": 50,
+      "azimDeg": 306.6,
+      "dist": 14.2,
+      "lxKm": -0.9,
+      "ly": 0.06,
+      "lzKm": -0.7,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 61.04,
+      "elevDeg": 26,
+      "azimDeg": 278,
+      "dist": 4.9,
+      "lxKm": 0.068,
+      "ly": 0.348,
+      "lzKm": 0.242,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 64.59,
+      "elevDeg": 25.5,
+      "azimDeg": 292,
+      "dist": 4.8,
+      "lxKm": 0.068,
+      "ly": 0.348,
+      "lzKm": 0.242,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 66.26,
+      "elevDeg": 52,
+      "azimDeg": 327.4,
+      "dist": 14.6,
+      "lxKm": -0.5,
+      "ly": 0.06,
+      "lzKm": 0.5,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 68.19,
+      "elevDeg": 58,
+      "azimDeg": 360,
+      "dist": 16.4,
+      "lxKm": 0,
+      "ly": 0.05,
+      "lzKm": 0,
+      "fov": 32.6,
+      "hold": false
+    },
+    {
+      "t": 70.32,
+      "elevDeg": 87,
+      "azimDeg": 360,
+      "dist": 29.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.4,
+      "hold": false
+    },
+    {
+      "t": 72.52,
+      "elevDeg": 89.4,
+      "azimDeg": 360,
+      "dist": 32,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 74.52,
+      "elevDeg": 89.4,
+      "azimDeg": 360,
+      "dist": 32,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.5,
+      "hold": true
+    }
+  ],
+  "studioSettings": {
+    "cameraSpeed": 1,
+    "captionHold": 3.55,
+    "showPlaces": true
+  }
+}

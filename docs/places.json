@@ -243,6 +243,24 @@
       "hasPreview": true
     },
     {
+      "id": "waltham-ma",
+      "title": "Waltham, MA",
+      "halfKm": 5,
+      "lat": 42.375,
+      "lon": -71.235,
+      "maxElev": 0.6759,
+      "hasPreview": true
+    },
+    {
+      "id": "watertown-ma",
+      "title": "Watertown, MA",
+      "halfKm": 5,
+      "lat": 42.3709,
+      "lon": -71.1828,
+      "maxElev": 0.5762,
+      "hasPreview": true
+    },
+    {
       "id": "westport-ma",
       "title": "Westport, MA",
       "halfKm": 5,

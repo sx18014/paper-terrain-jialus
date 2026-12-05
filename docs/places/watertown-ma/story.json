@@ -1,0 +1,624 @@
+{
+  "title": "Watertown, MA",
+  "lat": 42.3709,
+  "lon": -71.1828,
+  "halfKm": 5,
+  "duration": 74.52,
+  "showPlaceSign": false,
+  "captionStyle": "holo3d",
+  "captionHardCutOut": false,
+  "todayLabel": false,
+  "liveOverlayStart": 65.92,
+  "fadeOutSec": 1.8,
+  "timelineYears": [
+    1893,
+    1903,
+    1946,
+    1956,
+    2026
+  ],
+  "historicalMaps": [
+    {
+      "t": 0,
+      "file": "layers/historical/usgs_1893.webp",
+      "fadeDur": 0
+    },
+    {
+      "t": 13.68,
+      "file": "layers/historical/usgs_1903.webp",
+      "fadeDur": 1.39
+    },
+    {
+      "t": 31.08,
+      "file": "layers/historical/usgs_1946.webp",
+      "fadeDur": 1.39
+    },
+    {
+      "t": 47.28,
+      "file": "layers/historical/usgs_1956.webp",
+      "fadeDur": 1.39
+    },
+    {
+      "t": 65.92,
+      "file": "layers/historical/usgs_modern_topo.webp",
+      "fadeDur": 1.55
+    }
+  ],
+  "yearKeys": [
+    [
+      0,
+      1893
+    ],
+    [
+      16.49,
+      1903
+    ],
+    [
+      36.98,
+      1946
+    ],
+    [
+      47.23,
+      1956
+    ],
+    [
+      63.06,
+      2026
+    ],
+    [
+      74.52,
+      2026
+    ]
+  ],
+  "historicalEvents": [
+    {
+      "year": "1865:",
+      "caption": "The Commander’s Mansion rises at the Arsenal.",
+      "xKm": 1.623,
+      "zKm": 1.151,
+      "panelYawDeg": 29,
+      "isAreaWide": false,
+      "tStart": 8.08,
+      "tEnd": 11.9,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1898:",
+      "caption": "Oakley Country Club opens in Watertown.",
+      "xKm": 1.144,
+      "zKm": -0.611,
+      "panelYawDeg": 71,
+      "isAreaWide": false,
+      "tStart": 18.5,
+      "tEnd": 22.32,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1912:",
+      "caption": "Perkins opens its Watertown campus.",
+      "xKm": 0.6,
+      "zKm": 0.991,
+      "panelYawDeg": 175,
+      "isAreaWide": false,
+      "tStart": 25.58,
+      "tEnd": 29.4,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1919:",
+      "caption": "Appleton preserves the Browne House.",
+      "xKm": -1.4,
+      "zKm": -0.108,
+      "panelYawDeg": 281,
+      "isAreaWide": false,
+      "tStart": 34.6,
+      "tEnd": 38.42,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1950:",
+      "caption": "Newton opens Jackson Homestead as a museum.",
+      "xKm": -1.026,
+      "zKm": 1.739,
+      "panelYawDeg": 343,
+      "isAreaWide": false,
+      "tStart": 41.68,
+      "tEnd": 45.5,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "1990:",
+      "caption": "The Armenian Museum opens in Watertown.",
+      "xKm": -0.248,
+      "zKm": 0.496,
+      "panelYawDeg": 395,
+      "isAreaWide": false,
+      "tStart": 52.1,
+      "tEnd": 55.92,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
+      "year": "2005:",
+      "caption": "The Arsenal opens its arts center.",
+      "xKm": 1.496,
+      "zKm": 0.906,
+      "panelYawDeg": 285,
+      "isAreaWide": false,
+      "tStart": 61.12,
+      "tEnd": 64.94,
+      "highlightWords": [],
+      "accentKind": 0
+    }
+  ],
+  "explorePlaces": [
+    {
+      "year": "1865:",
+      "caption": "The Commander’s Mansion rises at the Arsenal.",
+      "xKm": 1.623,
+      "zKm": 1.151,
+      "era": "1893"
+    },
+    {
+      "year": "1898:",
+      "caption": "Oakley Country Club opens in Watertown.",
+      "xKm": 1.144,
+      "zKm": -0.611,
+      "era": "1893"
+    },
+    {
+      "year": "1899:",
+      "caption": "Watertown establishes Ridgelawn Cemetery.",
+      "xKm": -1.585,
+      "zKm": -0.598,
+      "era": "1903"
+    },
+    {
+      "year": "1912:",
+      "caption": "Perkins opens its Watertown campus.",
+      "xKm": 0.6,
+      "zKm": 0.991,
+      "era": "1903"
+    },
+    {
+      "year": "1919:",
+      "caption": "Appleton preserves the Browne House.",
+      "xKm": -1.4,
+      "zKm": -0.108,
+      "era": "1903"
+    },
+    {
+      "year": "1922:",
+      "caption": "The Historical Society purchases Fowle House.",
+      "xKm": 0.162,
+      "zKm": 0.286,
+      "era": "1903"
+    },
+    {
+      "year": "1950:",
+      "caption": "Newton opens Jackson Homestead as a museum.",
+      "xKm": -1.026,
+      "zKm": 1.739,
+      "era": "1946"
+    },
+    {
+      "year": "1990:",
+      "caption": "The Armenian Museum opens in Watertown.",
+      "xKm": -0.248,
+      "zKm": 0.496,
+      "era": "1956"
+    },
+    {
+      "year": "2005:",
+      "caption": "The Arsenal opens its arts center.",
+      "xKm": 1.496,
+      "zKm": 0.906,
+      "era": "2026"
+    },
+    {
+      "year": "2006:",
+      "caption": "Watertown renovates its Main Street library.",
+      "xKm": -0.328,
+      "zKm": 0.372,
+      "era": "2026"
+    }
+  ],
+  "camShots": [],
+  "flightPath": [
+    {
+      "t": 0,
+      "elevDeg": 89.4,
+      "azimDeg": 0,
+      "dist": 34,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.5,
+      "hold": false
+    },
+    {
+      "t": 2.4,
+      "elevDeg": 85,
+      "azimDeg": 0,
+      "dist": 30.2,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.4,
+      "hold": false
+    },
+    {
+      "t": 4.27,
+      "elevDeg": 52,
+      "azimDeg": 0,
+      "dist": 15.6,
+      "lxKm": 0,
+      "ly": 0.06,
+      "lzKm": -0.3,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 5.93,
+      "elevDeg": 48,
+      "azimDeg": 14,
+      "dist": 13.8,
+      "lxKm": 0.8,
+      "ly": 0.07,
+      "lzKm": -0.9,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 8,
+      "elevDeg": 26,
+      "azimDeg": 22,
+      "dist": 4.9,
+      "lxKm": 1.623,
+      "ly": 0.347,
+      "lzKm": 1.151,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 11.55,
+      "elevDeg": 25.5,
+      "azimDeg": 36,
+      "dist": 4.8,
+      "lxKm": 1.623,
+      "ly": 0.347,
+      "lzKm": 1.151,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 13.15,
+      "elevDeg": 86,
+      "azimDeg": 53.6,
+      "dist": 17.6,
+      "lxKm": -0.91,
+      "ly": 0,
+      "lzKm": -0.7,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 15.28,
+      "elevDeg": 86,
+      "azimDeg": 67.9,
+      "dist": 17.6,
+      "lxKm": 0.77,
+      "ly": 0,
+      "lzKm": -0.49,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 16.88,
+      "elevDeg": 48,
+      "azimDeg": 74.6,
+      "dist": 10.2,
+      "lxKm": 0.957,
+      "ly": 0.12,
+      "lzKm": -0.55,
+      "fov": 31.8,
+      "hold": false
+    },
+    {
+      "t": 18.42,
+      "elevDeg": 26,
+      "azimDeg": 78,
+      "dist": 4.9,
+      "lxKm": 1.144,
+      "ly": 0.575,
+      "lzKm": -0.611,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 21.97,
+      "elevDeg": 25.5,
+      "azimDeg": 64,
+      "dist": 4.8,
+      "lxKm": 1.144,
+      "ly": 0.575,
+      "lzKm": -0.611,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 23.64,
+      "elevDeg": 24,
+      "azimDeg": 121.2,
+      "dist": 6.4,
+      "lxKm": 1.412,
+      "ly": 0.18,
+      "lzKm": -0.035,
+      "fov": 31.4,
+      "hold": false
+    },
+    {
+      "t": 25.5,
+      "elevDeg": 26,
+      "azimDeg": 168,
+      "dist": 4.9,
+      "lxKm": 0.6,
+      "ly": 0.394,
+      "lzKm": 0.991,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 29.05,
+      "elevDeg": 25.5,
+      "azimDeg": 182,
+      "dist": 4.8,
+      "lxKm": 0.6,
+      "ly": 0.394,
+      "lzKm": 0.991,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 30.58,
+      "elevDeg": 54,
+      "azimDeg": 219.1,
+      "dist": 14.8,
+      "lxKm": 0.9,
+      "ly": 0.06,
+      "lzKm": 1.1,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 32.65,
+      "elevDeg": 50,
+      "azimDeg": 260.4,
+      "dist": 14.2,
+      "lxKm": -1.1,
+      "ly": 0.06,
+      "lzKm": 0.8,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 34.52,
+      "elevDeg": 26,
+      "azimDeg": 288,
+      "dist": 4.9,
+      "lxKm": -1.4,
+      "ly": 0.438,
+      "lzKm": -0.108,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 38.07,
+      "elevDeg": 25.5,
+      "azimDeg": 274,
+      "dist": 4.8,
+      "lxKm": -1.4,
+      "ly": 0.438,
+      "lzKm": -0.108,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 39.74,
+      "elevDeg": 24,
+      "azimDeg": 308.1,
+      "dist": 6.4,
+      "lxKm": -1.753,
+      "ly": 0.18,
+      "lzKm": 1.131,
+      "fov": 31.4,
+      "hold": false
+    },
+    {
+      "t": 41.6,
+      "elevDeg": 26,
+      "azimDeg": 336,
+      "dist": 4.9,
+      "lxKm": -1.026,
+      "ly": 0.376,
+      "lzKm": 1.739,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 45.15,
+      "elevDeg": 25.5,
+      "azimDeg": 350,
+      "dist": 4.8,
+      "lxKm": -1.026,
+      "ly": 0.376,
+      "lzKm": 1.739,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 46.75,
+      "elevDeg": 86,
+      "azimDeg": 371.8,
+      "dist": 17.6,
+      "lxKm": -0.56,
+      "ly": 0,
+      "lzKm": -0.77,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 48.88,
+      "elevDeg": 86,
+      "azimDeg": 389.5,
+      "dist": 17.6,
+      "lxKm": 0.77,
+      "ly": 0,
+      "lzKm": 0.35,
+      "fov": 32.8,
+      "hold": false
+    },
+    {
+      "t": 50.48,
+      "elevDeg": 48,
+      "azimDeg": 397.8,
+      "dist": 10.2,
+      "lxKm": 0.261,
+      "ly": 0.12,
+      "lzKm": 0.423,
+      "fov": 31.8,
+      "hold": false
+    },
+    {
+      "t": 52.02,
+      "elevDeg": 26,
+      "azimDeg": 402,
+      "dist": 4.9,
+      "lxKm": -0.248,
+      "ly": 0.319,
+      "lzKm": 0.496,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 55.57,
+      "elevDeg": 25.5,
+      "azimDeg": 388,
+      "dist": 4.8,
+      "lxKm": -0.248,
+      "ly": 0.319,
+      "lzKm": 0.496,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 57.1,
+      "elevDeg": 54,
+      "azimDeg": 349.5,
+      "dist": 14.8,
+      "lxKm": 1.1,
+      "ly": 0.06,
+      "lzKm": 0.6,
+      "fov": 32.4,
+      "hold": false
+    },
+    {
+      "t": 59.17,
+      "elevDeg": 50,
+      "azimDeg": 306.6,
+      "dist": 14.2,
+      "lxKm": -0.9,
+      "ly": 0.06,
+      "lzKm": -0.7,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 61.04,
+      "elevDeg": 26,
+      "azimDeg": 278,
+      "dist": 4.9,
+      "lxKm": 1.496,
+      "ly": 0.367,
+      "lzKm": 0.906,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 64.59,
+      "elevDeg": 25.5,
+      "azimDeg": 292,
+      "dist": 4.8,
+      "lxKm": 1.496,
+      "ly": 0.367,
+      "lzKm": 0.906,
+      "fov": 31,
+      "hold": true
+    },
+    {
+      "t": 66.26,
+      "elevDeg": 52,
+      "azimDeg": 327.4,
+      "dist": 14.6,
+      "lxKm": -0.5,
+      "ly": 0.06,
+      "lzKm": 0.5,
+      "fov": 32.2,
+      "hold": false
+    },
+    {
+      "t": 68.19,
+      "elevDeg": 58,
+      "azimDeg": 360,
+      "dist": 16.4,
+      "lxKm": 0,
+      "ly": 0.05,
+      "lzKm": 0,
+      "fov": 32.6,
+      "hold": false
+    },
+    {
+      "t": 70.32,
+      "elevDeg": 87,
+      "azimDeg": 360,
+      "dist": 29.8,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.4,
+      "hold": false
+    },
+    {
+      "t": 72.52,
+      "elevDeg": 89.4,
+      "azimDeg": 360,
+      "dist": 32,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.5,
+      "hold": true
+    },
+    {
+      "t": 74.52,
+      "elevDeg": 89.4,
+      "azimDeg": 360,
+      "dist": 32,
+      "lxKm": 0,
+      "ly": 0,
+      "lzKm": 0.4,
+      "fov": 33.5,
+      "hold": true
+    }
+  ],
+  "studioSettings": {
+    "cameraSpeed": 1,
+    "captionHold": 3.55,
+    "showPlaces": true
+  }
+}

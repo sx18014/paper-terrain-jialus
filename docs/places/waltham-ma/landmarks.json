@@ -1,0 +1,102 @@
+[
+  {
+    "year": 1854,
+    "caption": "Watchmakers begin production at the Waltham factory.",
+    "lat": 42.36694,
+    "lon": -71.24417,
+    "xKm": -0.754,
+    "zKm": 0.897,
+    "historySource": "https://www.walthamwatchfactory.com/history/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/American_Waltham_Watch_Company_Historic_District"
+  },
+  {
+    "year": 1857,
+    "caption": "Waltham establishes Mount Feake Cemetery.",
+    "lat": 42.36444,
+    "lon": -71.24944,
+    "xKm": -1.188,
+    "zKm": 1.175,
+    "historySource": "https://en.wikipedia.org/wiki/Mount_Feake_Cemetery",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Mount_Feake_Cemetery"
+  },
+  {
+    "year": 1886,
+    "caption": "The Paines complete Stonehurst.",
+    "lat": 42.3879472,
+    "lon": -71.2314472,
+    "xKm": 0.292,
+    "zKm": -1.441,
+    "historySource": "https://www.tclf.org/stonehurst",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Robert_Treat_Paine_Estate"
+  },
+  {
+    "year": 1893,
+    "caption": "Waltham acquires Prospect Hill parkland.",
+    "lat": 42.3867,
+    "lon": -71.2544,
+    "xKm": -1.595,
+    "zKm": -1.303,
+    "historySource": "https://www.city.waltham.ma.us/DocumentCenter/View/933/The-Old-Stone-Walls-of-Prospect-Hill-Park",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Prospect_Hill%2C_Waltham%2C_Massachusetts"
+  },
+  {
+    "year": 1893,
+    "caption": "The state establishes Beaver Brook Reservation.",
+    "lat": 42.3934156,
+    "lon": -71.1972687,
+    "xKm": 3.103,
+    "zKm": -2.05,
+    "historySource": "https://walthamlandtrust.org/wp-content/uploads/2020/06/Beaver-Brook-Reservations-Handbook-copy.pdf",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Beaver_Brook_Reservation"
+  },
+  {
+    "year": 1935,
+    "caption": "Preservationists organize to save Gore Place.",
+    "lat": 42.37222,
+    "lon": -71.21139,
+    "xKm": 1.942,
+    "zKm": 0.309,
+    "historySource": "https://goreplace.org/images/uploads/Gore_Place_Newsletter_Spring_2020%E2%80%93digital.pdf",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Gore_Place"
+  },
+  {
+    "year": 1948,
+    "caption": "Brandeis welcomes students to Waltham.",
+    "lat": 42.365664,
+    "lon": -71.259742,
+    "xKm": -2.035,
+    "zKm": 1.039,
+    "historySource": "https://www.brandeis.edu/about/history.html",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Brandeis_University"
+  },
+  {
+    "year": 1952,
+    "caption": "The Lymans donate their estate for preservation.",
+    "lat": 42.3834833,
+    "lon": -71.2287889,
+    "xKm": 0.511,
+    "zKm": -0.944,
+    "historySource": "https://www.historicnewengland.org/property/lyman-estate/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Lyman_Estate"
+  },
+  {
+    "year": 1968,
+    "caption": "Bentley opens its Waltham campus.",
+    "lat": 42.3876,
+    "lon": -71.2206,
+    "xKm": 1.184,
+    "zKm": -1.403,
+    "historySource": "https://www.bentley.edu/about/bentley-education/history",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bentley_University"
+  },
+  {
+    "year": 1988,
+    "caption": "The Charles River Museum opens.",
+    "lat": 42.372824,
+    "lon": -71.234172,
+    "xKm": 0.068,
+    "zKm": 0.242,
+    "historySource": "https://www.charlesrivermuseum.org/about-us",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Charles_River_Museum_of_Industry_%26_Innovation"
+  }
+]

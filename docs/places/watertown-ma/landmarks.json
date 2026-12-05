@@ -1,0 +1,102 @@
+[
+  {
+    "year": 1865,
+    "caption": "The Commander’s Mansion rises at the Arsenal.",
+    "lat": 42.36056,
+    "lon": -71.16306,
+    "xKm": 1.623,
+    "zKm": 1.151,
+    "historySource": "https://watertownmaculture.com/venue/commanders-mansion/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Commanding_Officer%27s_Quarters%2C_Watertown_Arsenal"
+  },
+  {
+    "year": 1898,
+    "caption": "Oakley Country Club opens in Watertown.",
+    "lat": 42.37639,
+    "lon": -71.16889,
+    "xKm": 1.144,
+    "zKm": -0.611,
+    "historySource": "https://en.wikipedia.org/wiki/Oakley_Country_Club",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Oakley_Country_Club"
+  },
+  {
+    "year": 1899,
+    "caption": "Watertown establishes Ridgelawn Cemetery.",
+    "lat": 42.376272,
+    "lon": -71.202073,
+    "xKm": -1.585,
+    "zKm": -0.598,
+    "historySource": "https://www.interment.net/data/us/ma/middlesex/ridgelawn-cemetery.htm",
+    "coordinateSource": "https://www.interment.net/data/us/ma/middlesex/ridgelawn-cemetery.htm"
+  },
+  {
+    "year": 1912,
+    "caption": "Perkins opens its Watertown campus.",
+    "lat": 42.362,
+    "lon": -71.1755,
+    "xKm": 0.6,
+    "zKm": 0.991,
+    "historySource": "https://www.perkins.org/our-history/perkins-milestones/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Perkins_School_for_the_Blind"
+  },
+  {
+    "year": 1919,
+    "caption": "Appleton preserves the Browne House.",
+    "lat": 42.37187,
+    "lon": -71.19982,
+    "xKm": -1.4,
+    "zKm": -0.108,
+    "historySource": "https://www.historicnewengland.org/property/browne-house/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Browne_House"
+  },
+  {
+    "year": 1922,
+    "caption": "The Historical Society purchases Fowle House.",
+    "lat": 42.36833,
+    "lon": -71.18083,
+    "xKm": 0.162,
+    "zKm": 0.286,
+    "historySource": "https://en.wikipedia.org/wiki/Edmund_Fowle_House",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Edmund_Fowle_House"
+  },
+  {
+    "year": 1950,
+    "caption": "Newton opens Jackson Homestead as a museum.",
+    "lat": 42.35528,
+    "lon": -71.19528,
+    "xKm": -1.026,
+    "zKm": 1.739,
+    "historySource": "https://home.nps.gov/places/massachusetts-jackson-homestead.htm",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Jackson_Homestead"
+  },
+  {
+    "year": 1990,
+    "caption": "The Armenian Museum opens in Watertown.",
+    "lat": 42.36644,
+    "lon": -71.18582,
+    "xKm": -0.248,
+    "zKm": 0.496,
+    "historySource": "https://www.armenianmuseum.org/history",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Armenian_Library_and_Museum_of_America"
+  },
+  {
+    "year": 2005,
+    "caption": "The Arsenal opens its arts center.",
+    "lat": 42.36276,
+    "lon": -71.16461,
+    "xKm": 1.496,
+    "zKm": 0.906,
+    "historySource": "https://www.watertownmanews.com/wp-content/uploads/2025/09/WADC-Final-Report-23Sep2005-1.pdf",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Mosesian_Center_for_the_Arts"
+  },
+  {
+    "year": 2006,
+    "caption": "Watertown renovates its Main Street library.",
+    "lat": 42.36756,
+    "lon": -71.18679,
+    "xKm": -0.328,
+    "zKm": 0.372,
+    "historySource": "https://content.civicplus.com/api/assets/83cee528-59f7-4825-bb3b-f23f932e6168",
+    "coordinateSource": "https://mapcarta.com/W29778289"
+  }
+]
