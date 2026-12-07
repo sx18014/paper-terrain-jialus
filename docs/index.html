@@ -867,6 +867,7 @@ async function init() {
   };
   let holoPhoto = null, holoPhotoPlace = null;
   let photoRequest = 0;
+  let lastFilmPhotoKey = '';
 
   function wrapBalancedLines(str, maxSingle = 28) {
     const clean = String(str || '').trim();
@@ -1183,6 +1184,11 @@ async function init() {
     });
 
     if (ev && !studioPathOverview) {
+      const filmPhotoKey = `${ev.year || ''}|${ev.caption || ''}`;
+      if (placeId === 'waltham-ma' && filmPhotoKey !== lastFilmPhotoKey) {
+        lastFilmPhotoKey = filmPhotoKey;
+        showHistoryPhoto(ev);
+      }
       const aIn = smoothstep(ev.tStart, ev.tStart + 0.28, curT);
       const aOut = (story.captionHardCutOut === true) ? 1.0 : smoothstep(ev.tEnd, ev.tEnd - 0.55, curT);
       const alpha = aIn * aOut;
@@ -1190,6 +1196,7 @@ async function init() {
       setHoloOpacity(alpha);
       targetDim = alpha;
     } else {
+      lastFilmPhotoKey = '';
       holoGroup.visible = false;
       setHoloOpacity(1.0);
       targetDim = 0;
