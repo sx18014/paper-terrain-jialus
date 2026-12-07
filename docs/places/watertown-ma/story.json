@@ -72,6 +72,16 @@
   ],
   "historicalEvents": [
     {
+      "year": "1831:",
+      "caption": "Mount Auburn Cemetery is consecrated.",
+      "xKm": 3.19005,
+      "zKm": 0.0226,
+      "panelYawDeg": 90,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
+    },
+    {
       "year": "1865:",
       "caption": "The Commander’s Mansion rises at the Arsenal.",
       "xKm": 1.623,
@@ -154,9 +164,26 @@
       "tEnd": 64.94,
       "highlightWords": [],
       "accentKind": 0
+    },
+    {
+      "year": "2011:",
+      "caption": "RLMG is born in Watertown, designing digital experiences for museums.",
+      "xKm": 2.53579,
+      "zKm": 0.34598,
+      "panelYawDeg": 300,
+      "isAreaWide": false,
+      "highlightWords": [],
+      "accentKind": 0
     }
   ],
   "explorePlaces": [
+    {
+      "year": "1831:",
+      "caption": "Mount Auburn Cemetery is consecrated.",
+      "xKm": 3.19005,
+      "zKm": 0.0226,
+      "era": "1893"
+    },
     {
       "year": "1865:",
       "caption": "The Commander’s Mansion rises at the Arsenal.",
@@ -225,6 +252,13 @@
       "caption": "Watertown renovates its Main Street library.",
       "xKm": -0.328,
       "zKm": 0.372,
+      "era": "2026"
+    },
+    {
+      "year": "2011:",
+      "caption": "RLMG is born in Watertown, designing digital experiences for museums.",
+      "xKm": 2.53579,
+      "zKm": 0.34598,
       "era": "2026"
     }
   ],

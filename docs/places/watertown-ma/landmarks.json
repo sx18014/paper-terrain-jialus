@@ -1,5 +1,27 @@
 [
   {
+    "year": 2011,
+    "caption": "RLMG is born in Watertown, designing digital experiences for museums.",
+    "lat": 42.3677919,
+    "lon": -71.1519669,
+    "xKm": 2.53579,
+    "zKm": 0.34598,
+    "historySource": "https://cdi.coop/rlmgs-strong-company-culture-creates-smooth-path-to-employee-ownership/",
+    "coordinateSource": "https://www.openstreetmap.org/way/29778224",
+    "coordinateNote": "Representative point for 70 Coolidge Hill Road, RLMG headquarters."
+  },
+  {
+    "year": 1831,
+    "caption": "Mount Auburn Cemetery is consecrated.",
+    "lat": 42.370697,
+    "lon": -71.1440117,
+    "xKm": 3.19005,
+    "zKm": 0.0226,
+    "historySource": "https://mountauburn.org/mount-auburn-consecrated/",
+    "coordinateSource": "https://www.openstreetmap.org/way/101309650",
+    "coordinateNote": "Representative point from the mapped cemetery polygon; the grounds cross Cambridge and Watertown."
+  },
+  {
     "year": 1865,
     "caption": "The Commander’s Mansion rises at the Arsenal.",
     "lat": 42.36056,
